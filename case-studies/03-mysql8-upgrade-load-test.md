@@ -1,7 +1,8 @@
 # Making a 19.8M-row `jobs` table pass load tests for the Aurora MySQL 5.7 → 8.0 upgrade
 
 **Stack:** Rails, Aurora MySQL 5.7/8.0, Gatling, AWS ECS, CloudFront, CloudWatch
-**Role:** Backend lead for the load-test track. I wrote the Gatling scenarios, the root-cause analysis, the index design and the code.
+
+**Role:** Owner — investigation, design, PoC, implementation, load test
 
 ## Problem
 
