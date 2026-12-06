@@ -1,6 +1,7 @@
 # Fan-out/fan-in CSV import on Sidekiq: 5× larger files, 13% faster
 
 **Stack:** Rails, Sidekiq, Redis, Aurora MySQL, AWS ECS Fargate, S3, CDK
+
 **Role:** Owner — investigation, design, PoC, implementation, load test
 
 ## Problem
