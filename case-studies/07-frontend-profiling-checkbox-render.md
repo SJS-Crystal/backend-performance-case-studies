@@ -1,6 +1,7 @@
 # Profiling a 20 s frontend freeze: an O(n²) checkbox plugin on a 500-row admin list
 
 **Stack:** Rails views, jQuery, iCheck, AdminLTE, Chrome DevTools Performance
+
 **Role:** Profiling, root-cause analysis, fix design and follow-up PoCs
 
 ## Problem
