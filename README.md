@@ -1,3 +1,8 @@
+# Self introduce
+Senior Software Engineer with 7+ years of experience designing, developing and optimizing Ruby on Rails applications. 
+Strong backend expertise in system design, SQL tuning, large-scale data migrations and production troubleshooting, with hands-on full-stack development using React and TypeScript. 
+Experienced in backend team leadership, automated testing, mentoring and delivery with international engineering teams.
+
 # Selected optimize performance case studies
 
 Each one is written as **problem → root cause → solution → measured result** (From production work on a large job-board platform (Rails · Aurora MySQL · OpenSearch · Sidekiq · Redis · ECS Fargate · CDK))
