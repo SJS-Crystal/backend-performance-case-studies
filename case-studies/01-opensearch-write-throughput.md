@@ -1,6 +1,7 @@
 # Cutting OpenSearch disk writes by 34–39% so nightly reindex batches stop hitting the EBS throughput ceiling
 
 **Stack:** Rails, OpenSearch (Elasticsearch API), AWS EBS gp3, Step Functions batches, CloudWatch
+
 **Role:** Owner — investigation, PoC, cost analysis, implementation
 
 ## Problem
