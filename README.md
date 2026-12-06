@@ -1,4 +1,4 @@
-# self-introduction
+# Self-introduction
 Senior Software Engineer with 7+ years of experience designing, developing and optimizing Ruby on Rails applications. 
 Strong backend expertise in system design, SQL tuning, large-scale data migrations and production troubleshooting, with hands-on full-stack development using React and TypeScript. 
 Experienced in backend team leadership, automated testing, mentoring and delivery with international engineering teams.
