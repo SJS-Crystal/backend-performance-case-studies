@@ -1,6 +1,7 @@
 # Deleting 923M rows across 20 tables: deletion from 5 h 21 m to 63 min, rollback from 57 h to 6 h 40 m
 
 **Stack:** Rails rake tasks, Aurora MySQL 8.0, multi-threaded Ruby
+
 **Role:** Designed and PoC'd the copy-and-swap approach and the bulk-load tuning on a production RDS clone. Built the rollback and verification tasks and ran the rehearsals.
 
 ## Problem
