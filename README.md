@@ -1,4 +1,4 @@
-# Selected optimze performance case studies
+# Selected optimize performance case studies
 
 Each one is written as **problem → root cause → solution → measured result** (From production work on a large job-board platform (Rails · Aurora MySQL · OpenSearch · Sidekiq · Redis · ECS Fargate · CDK))
 
