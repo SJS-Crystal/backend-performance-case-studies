@@ -1,6 +1,7 @@
 # Idempotent order submission with a Redis idempotency key
 
 **Stack:** Rails, Redis, Aurora MySQL
+
 **Role:** Owner — RCA, design, implementation, test design
 
 ## Problem
