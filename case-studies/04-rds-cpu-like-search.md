@@ -1,6 +1,7 @@
 # Removing a join to an 82 GB table: RDS CPU on heavy searches from 83.9% to 22.7%
 
 **Stack:** Rails, Aurora MySQL 5.7, DB triggers, rake tasks
+
 **Role:** Owner — root-cause report, 3 PRs, trigger work, PoC and test reports
 
 ## Problem
