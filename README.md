@@ -1,6 +1,6 @@
-# Selected case studies
+# Selected optimze performance case studies
 
-Each one is written as **problem → root cause → solution → measured result**, from production work on a large job-board platform (Rails · Aurora MySQL · OpenSearch · Sidekiq · Redis · ECS Fargate · CDK).
+Each one is written as **problem → root cause → solution → measured result** (From production work on a large job-board platform (Rails · Aurora MySQL · OpenSearch · Sidekiq · Redis · ECS Fargate · CDK))
 
 | # | Case study | Headline result |
 |---|---|---|
